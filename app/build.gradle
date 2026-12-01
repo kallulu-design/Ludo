@@ -1,0 +1,4 @@
+plugins { id 'com.android.application' }
+android { namespace 'com.dominion.ludomasters'; compileSdk 35
+  defaultConfig { applicationId 'com.dominion.ludomasters'; minSdk 24; targetSdk 28; versionCode 1; versionName '0.3-test' }
+}
